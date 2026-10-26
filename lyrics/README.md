@@ -38,17 +38,29 @@ were decoded as Windows 1256 for the independent comparison. Both decoders
 then agreed on every non-whitespace character in the complete source.
 Unicode line separators were converted to LF and excessive empty lines were
 normalized. Words, punctuation, diacritics, speaker labels, sung repetitions
-and live speeches were preserved. All 22 output files passed non-whitespace
-character preservation, UTF-8 round-trip, unique filename and bracket checks.
+and live speeches were preserved during the initial import. All 22 files
+passed non-whitespace character preservation, UTF-8 round-trip, unique filename
+and bracket checks at that stage. The subsequent accidental-paste correction
+is documented below.
+
+## Editorial corrections
+
+On 2026-10-26, following the owner's correction instruction, the second
+identical complete copy of track 19, Добро и Зло, was removed as an accidental
+paste. The retained complete copy, its internal choruses and wording are
+unchanged. All 22 Vol. I texts were scanned; no other exact whole-text duplicate
+was found.
+
+Correct obvious typographical errors and accidental duplicate pastes before
+publication, and record substantive corrections here. Preserve intentional sung
+repetitions, live restarts and stage dialogue. An unresolved passage such as
+`[?]` requires evidence; do not invent words.
 
 ## Source details awaiting review
 
 - Track 18, I Rise: the source contains `[?]` under Lezzy and an explicit
   `[Restart]`. Both are preserved. The unresolved passage has not been guessed.
   The block ends with `Every scar is a story`; no ending was added.
-- Track 19, Добро и Зло: the source contains two identical complete copies of
-  the text. Both are preserved pending owner or audio review. A missing line
-  break before the second `[Intro]` was restored without changing text.
 - Track 14, Fire Drones Show: the supplied annotation
   `[Instrumental with Non-Lyrical Vocals]` is preserved as an annotation.
 - Track 22, End, Vol. 1: both spoken introductions and the Drum Solo and
